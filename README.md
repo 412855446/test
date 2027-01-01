@@ -54,6 +54,5 @@ See [`docs/SPECIFICATIONS.md`](docs/SPECIFICATIONS.md) for routes and data contr
 
 ## Presentation video
 
-Replace `YOUR_VIDEO_ID` with the final YouTube/Google Drive/Panopto link before submission.
 
-[![Presentation Video](docs/presentation-thumbnail.svg)](https://youtu.be/YOUR_VIDEO_ID)
+[![Presentation Video]](https://youtu.be/5Bb6aJFAGkA)
