@@ -55,4 +55,4 @@ See [`docs/SPECIFICATIONS.md`](docs/SPECIFICATIONS.md) for routes and data contr
 ## Presentation video
 
 
-[![Presentation Video]](https://youtu.be/5Bb6aJFAGkA)
+[![Presentation Video](https://img.youtube.com/vi/5Bb6aJFAGkA/hqdefault.jpg)] (https://youtu.be/5Bb6aJFAGkA)
